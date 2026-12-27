@@ -5,13 +5,20 @@ I build systems that help database teams decide what to do when an alert fires. 
 
 [Explore my 11 projects](https://github.com/chandankumar99/ai-ml-portfolio) · [Read my technical blog](https://mysqlsolutionsarchitect.blogspot.com/)
 
-## Three projects to start with
+## AnythingLLM customization
+
+### [Excel incident analytics with Qdrant](https://github.com/chandankumar99/ai-ml-portfolio/tree/main/projects/02-rag-alert-intelligence/)
+
+**“How many incidents happened last year?”** I customized AnythingLLM so operations teams can upload Excel incident and alert histories, index the records in Qdrant and ask questions in plain English. The workflow routes counts to structured analytics and uses hybrid search to find similar incidents.
+
+### [AI agents for PostgreSQL, MongoDB and Redis](https://github.com/chandankumar99/ai-ml-portfolio/tree/main/projects/03-agentic-dba-assistant/)
+
+I built database-specific assistants into AnythingLLM so DBAs can investigate performance through conversation. The examples show how the agents distinguish active PostgreSQL sessions, open MongoDB connections and connected Redis clients.
+
+## More projects
 
 **[Self-healing for databases](https://github.com/chandankumar99/ai-ml-portfolio/tree/main/projects/01-agentic-self-healing/)**  
 A crash alert arrives after MongoDB has recovered. The agent records the evidence and leaves the running service alone.
-
-**[Alert search and analytics](https://github.com/chandankumar99/ai-ml-portfolio/tree/main/projects/02-rag-alert-intelligence/)**  
-“How many MongoDB alerts?” returns three exact records. A question about memory pressure retrieves relevant messages.
 
 **[Automotive demand forecasting](https://github.com/chandankumar99/ai-ml-portfolio/tree/main/projects/08-demand-forecasting/)**  
 On 22 synthetic test months, the model averaged 3.22 units of absolute error. Using the same month last year averaged 12.18 units.
